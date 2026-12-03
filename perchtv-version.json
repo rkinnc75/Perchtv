@@ -1,8 +1,8 @@
 {
-  "versionCode": 1040,
-  "versionName": "0.1.41",
-  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.41/PerchTV-v0.1.41.apk",
-  "apkSha256": "1697f69e6a8435ae5e09c32d02034ad1cf04adecbbf7ba540b49f9fe12c58166",
-  "changelog": "# PerchTV 0.1.41\n\nUp next comes in the episode's last minute, over the picture, and the television plays on through the rest of the series with the phone asleep.\n\n## WHAT CHANGED\n\n- Up next shows over the picture in the last minute of a series episode, instead of after it ends. OK still pauses; an arrow moves to Play now or Cancel, and Back closes the card. When the episode ends, the next one plays.\n- A series sent from MobileIPTV 0.6.13 plays on episode after episode with the phone asleep: the television keeps the rest of the series and asks the phone for more only when it runs out.\n- Samsung televisions: series episodes play again (0.1.39 could not open them), and Voice Guide reads the Up next card's choices.\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.39: the media keys on the Onn, quicker reconnects after a network drop, and track names from the file.",
-  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.41"
+  "versionCode": 1041,
+  "versionName": "0.1.42",
+  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.42/PerchTV-v0.1.42.apk",
+  "apkSha256": "7da8f60cf9753c32b5ba96d660c42a8dcba05348f4ad06206a382870497ab305",
+  "changelog": "# PerchTV 0.1.42\n\nOne episode runs into the next without the PerchTV screen, captions stay as you set them, and a cast can open PerchTV when it is closed.\n\n## WHAT CHANGED\n\n- Series: when an episode ends, the next one starts without the PerchTV screen in between.\n- Captions: on the Onn, English captions are picked by default, and Audio and captions in the PerchTV menu has a Caption language page to pick another. On Samsung televisions, the caption track you picked stays picked for the next episodes of the series.\n- When a provider refuses a stream, the television tries again with no user agent, then with each of the phone's fallback agents (sent by MobileIPTV 0.6.14), keeping the stream's other headers.\n- Wake on send: on Samsung televisions, a cast from MobileIPTV 0.6.14 or Perch opens PerchTV when it is closed, when the phone is on the television's Wi-Fi. On the Onn, PerchTV stays connected in the background from start-up and comes forward when a cast arrives, once \"Display over other apps\" is turned on for it; until then the phone says which setting to turn on.\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.41: Up next over the picture in an episode's last minute, and a series playing on with the phone asleep.",
+  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.42"
 }
