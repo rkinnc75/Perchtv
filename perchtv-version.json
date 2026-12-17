@@ -1,8 +1,8 @@
 {
-  "versionCode": 1044,
-  "versionName": "0.1.45",
-  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.45/PerchTV-v0.1.45.apk",
-  "apkSha256": "3b2b5020086325d2d6405058968ef990399b2cab46b2e8575cd67cc89f5a6238",
-  "changelog": "# PerchTV 0.1.45\n\nA film whose sound the television cannot play now plays with a line that says so, and a picture it cannot show is refused at once.\n\n## WHAT CHANGED\n\n- When the television can play a film's picture but not its sound (ALAC on both televisions; DTS and TrueHD on Samsung), the film plays and a line over the picture names the sound, for 10 seconds. Before, it played silently, or stopped and tried again.\n- Samsung televisions: iPhone-style .mov files with ALAC sound, sent from your phone, play their picture instead of failing.\n- Samsung televisions: a 120 or 240 fps video sent from Perch says it may not play smoothly.\n- Samsung televisions: when PerchTV's own player cannot show a film it took first, the television's player gets its turn before the film fails.\n- A video in a format the television cannot show, for example ProRes sent from Perch, fails at once with the reason, instead of playing sound over a still screen.\n- Onn and Chromecast: HEVC video in 4:2:2 or 4:4:4 color is refused at once, instead of after 8 seconds; spatial video still plays.\n- Onn and Chromecast: pausing a film in its first seconds no longer counts toward the \"no picture came\" limit.\n- Onn and Chromecast: the Debug panel no longer shows a pairing's id.\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.44: films from a server the Samsung's player gave up on start in a few seconds, and each episode's picture shows on Android TV.",
-  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.45"
+  "versionCode": 1045,
+  "versionName": "0.1.46",
+  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.46/PerchTV-v0.1.46.apk",
+  "apkSha256": "23949a592ae3c6db9acd2002fcbce8d8a71a14f67b6b5ac9f3da8ace3d9fa24b",
+  "changelog": "# PerchTV 0.1.46\n\nOn Onn and Chromecast, your phone gets the right reason when a film cannot play, and the Debug panel no longer shows a pairing code.\n\n## WHAT CHANGED\n\n- Onn and Chromecast: a new film no longer starts by reporting the last film's position to the phone. When the television cannot show the new film's format, Perch now says so, even right after another film has played.\n- Onn and Chromecast: the Debug panel says that a pairing code is on screen, and no longer shows the code itself.\n- Samsung televisions: nothing new. The number moves with the other televisions.\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.45: a film whose sound the television cannot play says so over the picture, and a picture it cannot show is refused at once.",
+  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.46"
 }
