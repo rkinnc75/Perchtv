@@ -1,8 +1,8 @@
 {
-  "versionCode": 1046,
-  "versionName": "0.1.47",
-  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.47/PerchTV-v0.1.47.apk",
-  "apkSha256": "edd95f2343fc6fdb2afa67a9d12b58fd2afe4dfed9d6cced5763b13dc2e8906b",
-  "changelog": "# PerchTV 0.1.47\n\nYour phone can keep the name you gave this television, even after you unpair it.\n\n## WHAT CHANGED\n\n- All televisions: PerchTV keeps a random id that is used only for the television's name. When you pair again, your phone can recognise the television and give it the name you chose before. The id goes only to paired phones, encrypted, and never into a log. This needs MobileIPTV 0.6.18 or Perch 0.1.14.\n- Onn and Chromecast: PerchTV's data stays out of Android's backups and device transfers.\n- Samsung televisions: a new film no longer starts by reporting the last film's position to the phone, so the phone gives the right reason when a film cannot play.\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.46.",
-  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.47"
+  "versionCode": 1047,
+  "versionName": "0.1.48",
+  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.48/PerchTV-v0.1.48.apk",
+  "apkSha256": "763b4a29667ecf52148c1b59845e20f26b62c6c575b238155834c60aa5c1037f",
+  "changelog": "# PerchTV 0.1.48\n\nA film no longer opens twice after a short drop in the connection, and a picture left paused dims. If you use Perch, update it to 0.1.15 first.\n\n## WHAT CHANGED\n\n- All televisions: a film no longer opens twice when your phone's connection drops just after you send it.\n- All televisions: a paused picture dims after 5 minutes and again after 15. Any key brings it back.\n- All televisions: Stop and the sleep timer also stop the next episode.\n- Onn and Chromecast: changing the language, the text size or dark mode no longer ends what is playing.\n- Onn and Chromecast: PerchTV looks for an update each time you open it.\n- Onn and Chromecast: sending to a sleeping television turns its screen on. \"Display over other apps\" must be on for PerchTV.\n- Samsung televisions: a film that fails while it is paused opens again where you left it, and the sound and subtitles you chose stay after a reconnect.\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.47: your phone keeps the name you gave this television.",
+  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.48"
 }
