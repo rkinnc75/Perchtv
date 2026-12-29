@@ -1,8 +1,8 @@
 {
-  "versionCode": 1048,
-  "versionName": "0.1.49",
-  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.49/PerchTV-v0.1.49.apk",
-  "apkSha256": "e9519c2b32d6d44e553960f4e10d1deacfa28df174ea06fad8f90f3279a33002",
-  "changelog": "# PerchTV 0.1.49\n\nChannels from a Roost server come back sooner when they freeze, and a paused channel stays paused when its connection drops.\n\n## WHAT CHANGED\n\n- All televisions: when a channel from a Roost server at home freezes, PerchTV tells the server, and the server moves to the channel's next source. This needs Roost build 77 or later. Other servers are not asked anything.\n- Onn and Chromecast: a channel you paused stays paused when its connection drops. Play opens it again, live. Before, it could start playing by itself, or play on well behind live.\n- Onn and Chromecast: when a frozen picture came back by itself just before a reconnect, \"The stream ended\" showed for a few seconds. It no longer does.\n- Onn and Chromecast: a film you paused while its connection was gone goes on from where it was, not from the start.\n- Samsung televisions: a live channel that drops after it has shown a picture is opened again. Before, it could end with \"The television could not play that stream\".\n\n## WHAT STAYS THE SAME\n\n- Everything in 0.1.48: your phone keeps the name you gave this television.",
-  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.49"
+  "versionCode": 1049,
+  "versionName": "0.1.50",
+  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.50/PerchTV-v0.1.50.apk",
+  "apkSha256": "95e57f3684db1160a6ad7e23a149d65a2fa5f289406227c1c979561d9eb481e8",
+  "changelog": "# PerchTV 0.1.50\n\nA channel that can't start is tried again and ends with a message, and a network outage no longer ends what you were watching.\n\n## WHAT CHANGED\n\n- All televisions: when the television loses its network, PerchTV waits up to 15 minutes and goes on by itself when the network is back.\n- All televisions: a radio station shows its name on black.\n- Onn and Chromecast: a channel that never shows a picture is tried again after 30 to 50 seconds, and after five tries says so. Before, it could stay on Loading for many minutes.\n- Onn and Chromecast: a picture that freezes while the sound goes on comes back by itself. A slow channel that is still loading is left to finish.\n- Onn and Chromecast: DASH channels play.\n- Onn and Chromecast: captions of a live channel show when the channel doesn't name their language.\n- Onn and Chromecast: \"Later\" on the update card asks again the next day. Before, that version was never offered again.\n- Other Android TV boxes: text and the pairing code have the right size.",
+  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.50"
 }
