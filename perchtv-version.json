@@ -1,8 +1,8 @@
 {
-  "versionCode": 1050,
-  "versionName": "0.1.51",
-  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.51/PerchTV-v0.1.51.apk",
-  "apkSha256": "c6644c8d787fd21696515d405b8cc8f90586b620959d32a0f3b292ee4eb63db9",
-  "changelog": "# PerchTV 0.1.51\n\nPress OK during a live channel to see what's on, and let films play at their own speed on your television.\n\n## WHAT CHANGED\n\n- All televisions: OK on the remote during a live channel shows the programme on now, how long is left and what's next, for five seconds. The channel keeps playing. Your phone needs MobileIPTV 0.6.25.\n- Android TV: \"Match the film's frame rate\" in the menu (hold OK) switches the television to the film's own speed, so slow camera moves are smooth. It's off until you turn it on. The screen goes black for a moment when it switches.",
-  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.51"
+  "versionCode": 1051,
+  "versionName": "0.1.52",
+  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.52/PerchTV-v0.1.52.apk",
+  "apkSha256": "512467046b8b0dd05895013e9308c14e2ff9245809495168944c92c5255035c8",
+  "changelog": "# PerchTV 0.1.52\n\nPerchTV now tells you when your television's date may be what stops it from connecting.\n\n## WHAT CHANGED\n\n- All televisions: if the date looks wrong, PerchTV shows the date the television has and suggests turning on automatic date and time. Before, it only showed an error like \"Chain validation failed\".\n- Android TV: once the date is right, PerchTV connects by itself within seconds.\n- Android TV: after the television sleeps and blocks the network, PerchTV connects again as soon as the network is back. Before, that could take half a minute or more.\n- Samsung: only a date earlier than this version of PerchTV can be noticed.",
+  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.52"
 }
