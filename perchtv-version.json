@@ -1,8 +1,8 @@
 {
-  "versionCode": 1051,
-  "versionName": "0.1.52",
-  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.52/PerchTV-v0.1.52.apk",
-  "apkSha256": "512467046b8b0dd05895013e9308c14e2ff9245809495168944c92c5255035c8",
-  "changelog": "# PerchTV 0.1.52\n\nPerchTV now tells you when your television's date may be what stops it from connecting.\n\n## WHAT CHANGED\n\n- All televisions: if the date looks wrong, PerchTV shows the date the television has and suggests turning on automatic date and time. Before, it only showed an error like \"Chain validation failed\".\n- Android TV: once the date is right, PerchTV connects by itself within seconds.\n- Android TV: after the television sleeps and blocks the network, PerchTV connects again as soon as the network is back. Before, that could take half a minute or more.\n- Samsung: only a date earlier than this version of PerchTV can be noticed.",
-  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.52"
+  "versionCode": 1052,
+  "versionName": "0.1.53",
+  "apkUrl": "https://github.com/rkinnc75/Perchtv/releases/download/perchtv-v0.1.53/PerchTV-v0.1.53.apk",
+  "apkSha256": "69c9596f5a6646ae74a7664f1659141dffba42c5d9cf62b3bb7376941302efda",
+  "changelog": "# PerchTV 0.1.53\n\nPerchTV now tells you when your television may keep a send from waking it.\n\n## WHAT CHANGED\n\n- Android TV: if your television cuts PerchTV off while it sleeps, PerchTV says so and asks you to turn the television on with the remote before you send something.\n- Android TV: if PerchTV did not start by itself after a restart or an update, it says so and asks you to open it once before you send something.\n- Android TV: both messages show on the paired screen for the first two minutes. Press any key on the remote to see them again.\n- Samsung: nothing changed except the version number.",
+  "releasePageUrl": "https://github.com/rkinnc75/Perchtv/releases/tag/perchtv-v0.1.53"
 }
